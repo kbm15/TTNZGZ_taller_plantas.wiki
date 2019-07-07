@@ -12,3 +12,11 @@ Cualquier duda sobre el funcionamiento de la extension la podeis resolver consul
 https://docs.platformio.org/en/latest/ide/vscode.html#quick-start  
   
 # Configuracion Heltec  
+Cuando tengamos todo a punto, podemos crear un nuevo proyecto desde la pagina principal de Platform.io.  
+Nos generara automaticamente los mapeos de pines y un par de archivos que necesitamos para la placa.  
+![Nuevo proyecto](https://raw.githubusercontent.com/kbm15/TTNZGZ_taller_plantas/master/wiki/taller1.png)  
+
+  
+# Descarga de librerias
+Desde la extension Platform.io tambien podemos bajarnos la ultima version de la libreria LMIC que usaremos para el programa, asi como ejemplos que podemos usar a la hora de confeccionar la aplicacion. 
+![Libreria](https://raw.githubusercontent.com/kbm15/TTNZGZ_taller_plantas/master/wiki/taller2.png)  
