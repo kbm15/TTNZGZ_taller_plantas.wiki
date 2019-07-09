@@ -20,3 +20,9 @@ Nos generara automaticamente los mapeos de pines y un par de archivos que necesi
 # Descarga de librerias
 Desde la extension Platform.io tambien podemos bajarnos la ultima version de la libreria LMIC que usaremos para el programa, asi como ejemplos que podemos usar a la hora de confeccionar la aplicacion. 
 ![Libreria](https://raw.githubusercontent.com/kbm15/TTNZGZ_taller_plantas/master/wiki/taller2.png)  
+  
+    
+# Flow Node-red
+En node-red generamos un flujo que finalmente tendra una pinta como esta.  
+![Flow](https://raw.githubusercontent.com/kbm15/TTNZGZ_taller_plantas/master/wiki/fred.jpg)  
+   
